@@ -1,1 +1,1 @@
-Welcome to the HikingPartners wiki!
+Project sprints are listed and described in respective folders.
