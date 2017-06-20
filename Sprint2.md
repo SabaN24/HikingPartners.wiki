@@ -1,2 +1,1 @@
-* Profile implementation
-* News feed implementation
+* Hike posts and comments implementation
