@@ -3,3 +3,4 @@
 * Main page (list of hikes)
 * Sending request about joining hike
 * "Interview" with creator
+* Adding new hike
